@@ -30,7 +30,7 @@ The GFE database has a new schema that more clearly centralizes the GFE node and
 
 **lg** - Little g group with "g" character
 
-**lgx ** - Little g group without "g" (clinical use)
+**lgx** - Little g group without "g" (clinical use)
 
 **2nd_FIELD** - first two fields of nomenclature (deprecated)
 
@@ -39,3 +39,29 @@ The GFE database has a new schema that more clearly centralizes the GFE node and
 This query `MATCH (n:GFE)-[:HAS_FEATURE]-(f:FEATURE)  where n.name ='HLA-A*01:03:01:01' RETURN f.term, f.rank
 order by f.term, f.rank` returns the corresponding features. 
 ![query result](https://github.com/nmdp-bioinformatics/GFE/blob/master/images/GFE4.png)
+
+
+***
+
+### Edges
+
+**HAS_FEATURE** - links a GFE to a FEATURE
+
+**2nd_FIELD** - links an IMGT_HLA node to a 2nd_FIELD node (deprecated)
+
+**HAS_CDS** - links a sequence to its CoDing sequence (CDS) 
+
+**HAS_SEQUENCE** - links a GFE to the full sequence 
+
+**HAS_ALIGNMENT** - deprecated
+
+**G**
+
+**HAS_GFE**
+
+**lg**
+
+**lgx**
+
+
+ 
