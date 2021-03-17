@@ -85,4 +85,14 @@ Here is a simple example of a relationship between and IMGT_HLA allele (`HLA-DRB
 In this example, the GFE associated with this allele changed between 3.41.0 and 3.42.0 
 
 
+***
+
  
+## Quarterly Updates Process
+TODO
+
+## How to submit sequences for annotation
+TODO
+
+## REST API gfe-service
+TODO
