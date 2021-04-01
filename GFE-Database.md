@@ -3,24 +3,24 @@
 
 The GFE database has a new schema that more clearly centralizes the GFE node and makes the IMGT_HLA curation and IMGT_HLA database versioning as optional annotation of GFEs.
 
-![schema](https://github.com/nmdp-bioinformatics/GFE/blob/master/images/GFE3.png)
+![schema](https://github.com/nmdp-bioinformatics/GFE/blob/0fb719a84db802e93ad347906a76223a44d1ea3e/images/45D8F9B2-DC6C-4EAD-BCAE-5DD1B20F8079.jpeg)
 
 ### Nodes 
 **GFE** - Each node represents a distinct GFE object.  For example, a GFE with gfe_name="HLA-Aw2-1-1-1-1-4-1-1-1-2-1-1-1-1-1-1-4" corresponds to a  full sequence and also 17 features (FIVE_PRIME_UTR, EXON (1-8), INTRON (1-7), THREE_PRIME_UTR)
 
-**GEN_ALIGN** - Genomic alignment of the genomic sequence corresponding to the GFE (deprecated)
+**GenomicAlignment** - Genomic alignment of the genomic sequence corresponding to the GFE (deprecated)
 
-**NUC_ALIGN** - Nucleoside alignment of the CDS nucleotide sequence corresponding to the GFE (deprecated)
+**NucleotideAlignment** - Nucleoside alignment of the CDS nucleotide sequence corresponding to the GFE (deprecated)
 
-**PROT_ALIGN** - Protein alignment of the amino acid sequences (deprecated)
+**ProteinAlignment** - Protein alignment of the amino acid sequences (deprecated)
 
 **IMGT_HLA** - The name in the IPD/IMGT-HLA database
 
 **CDS** - CoDing sequence (deprecated)
 
-**SEQUENCE** - The nucleotide sequence corresponding to the GFE
+**Sequence** - The nucleotide sequence corresponding to the GFE
 
-**FEATURE** - A feature is a tuple of: locus, term, rank and sequence.  locus is "anything in [HUGO](https://www.genenames.org/)", term is "anything in [http://www.sequenceontology.org/](sequence ontology)" 
+**Feature** - A feature is a tuple of: locus, term, rank and sequence.  locus is "anything in [HUGO](https://www.genenames.org/)", term is "anything in [http://www.sequenceontology.org/](sequence ontology)" 
 
 **G** - Big G group
 
@@ -28,16 +28,12 @@ The GFE database has a new schema that more clearly centralizes the GFE node and
 
 **lgx** - Little g group without "g" (clinical use)
 
-**2nd_FIELD** - first two fields of nomenclature (deprecated)
-
 
 ***
 
 ### Edges
 
 **HAS_FEATURE** - links a GFE to a FEATURE
-
-**2nd_FIELD** - links an IMGT_HLA node to a 2nd_FIELD node (deprecated)
 
 **HAS_CDS** - links a sequence to its CoDing sequence (CDS) 
 
