@@ -64,15 +64,15 @@ With this schema it is possible to analyze GFEs that do not have an IMGT_HLA ref
 To see the how a GFE expands to its constituent components, this query `MATCH (n:GFE)-[:HAS_FEATURE]-(f:FEATURE)  where n.name ='HLA-A*01:03:01:01' RETURN f.term, f.rank
 order by f.term, f.rank` returns the corresponding features associated with the GFE referred to by the IMGT_HLA allele `HLA-A*01:03:01:01`.
 
-![query result](https://github.com/nmdp-bioinformatics/GFE/blob/master/images/GFE4.png)
+![query result](https://github.com/nmdp-bioinformatics/GFE/blob/225e9c4be40f0bd3f16044502efa8a00841cb2c9/images/Neo4j%20Browser.png)
 
 These features each have an accession number that is unique in the context of the (locus, term and rank) combination and is a **permanent reversible 1-to-1 mapping** between the sequence and the accession number in that context.
 
 This is important because the mapping between IMGT_HLA names and sequences is not permanent/reversible/1-to-1.  Nor is the mapping between IMGT_HLA names and IMGT accession numbers permanent/reversible/1-to-1.  Nor is the mapping between IMGT accession numbers and sequence permanent/reversible/1-to-1.
 
-Here is a simple example of a relationship between and IMGT_HLA allele (`HLA-DRB1*08:01:01`) and the corresponding GFE.
+Here is a simple example of a relationship between and IMGT_HLA allele (`HLA-DRB1*11:17`) and the corresponding GFE.
 
-![GFE example](https://github.com/nmdp-bioinformatics/GFE/blob/master/images/GFE2.png)
+![GFE example](https://github.com/nmdp-bioinformatics/GFE/blob/225e9c4be40f0bd3f16044502efa8a00841cb2c9/images/157B500B-9399-4B46-9E48-628F72C869C0.jpeg)
 
-In this example, the GFE associated with this allele changed between 3.41.0 and 3.42.0 
+In this example, the GFE associated with this allele changed between 3.42.0 and 3.43.0 
 
