@@ -9,7 +9,7 @@ HLA genotyping via next generation sequencing (NGS) poses challenges for the use
 The unique sequences in each gene feature of a given HLA gene can be sequentially numbered, and applied to construct a new name for that allele consisting of one field for each GF, containing the unique number for that GF nucleotide sequence and delimited by dashes, prefaced with the allele name followed by a ‘w’ (for Workshop) to identify the provisional nature of this notation.
 
 Example:
-The HLA-A gene has 8 exons.  To represent the sequence of a variant of this genes involves determination of the 17 features: 3’UTR, 8 exons, 7 introns, 5’UTR. The allele named `HLA-A*01:01:01:01` has a corresponding sequence which can be aligned an [[eunumerated|GFE Enumeration]] and the 17 numbers can be joined by hyphens to produce the string `HLA-Aw2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-4`.
+The HLA-A gene has 8 exons.  To represent the sequence of a variant of this genes involves determination of the 17 features: 3’UTR, 8 exons, 7 introns, 5’UTR. The allele named `HLA-A*01:01:01:01` has a corresponding sequence which can be aligned and [[annotated|GFE Annotation]] and the 17 numbers can be joined by hyphens to produce the string `HLA-Aw2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-4`.
 
 ## References
 
