@@ -1,6 +1,9 @@
 Welcome to the GFE wiki!
 
-# topics
+This is the starting point for information about the GFE database and services
+
+# Topics:
+
 ## What is a [[GFE|GFE Introduction]]?
 ## What is the [[GFE Database|GFE Database]]?
 
