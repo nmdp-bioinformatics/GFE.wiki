@@ -10,4 +10,6 @@ The [py-gfe](https://github.com/nmdp-bioinformatics/py-gfe) module performs all 
 
 Live at [http://gfe.b12x.org/ui](http://gfe.b12x.org/ui)
 
+## Swagger interface as of 2021-04-01
 
+![swagger](https://github.com/nmdp-bioinformatics/GFE/blob/ce1376a063bcde48dac102e50f0b19c0ee0eb224/images/Screen%20Shot%202021-04-01%20at%2010.04.28.png)
