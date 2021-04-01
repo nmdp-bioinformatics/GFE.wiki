@@ -1,7 +1,7 @@
 Welcome to the GFE wiki!
 
 
-Read about the [[GFE Database|GFEDB]]
+## Read about the [[GFE Database|GFE Database]]
 
 ## Quarterly Updates Process
 TODO
