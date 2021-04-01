@@ -56,15 +56,16 @@ The GFE database has a new schema that more clearly centralizes the GFE node and
 
 The representation of a single GFE, for example corresponding to the allele `HLA-A*01:03:01:01` can be understood from the graph 
 
-![GFE query](https://github.com/nmdp-bioinformatics/GFE/blob/master/images/GFE1.png)
+![GFE query](https://github.com/nmdp-bioinformatics/GFE/blob/225e9c4be40f0bd3f16044502efa8a00841cb2c9/images/Neo4j%20Browser.png)
 
 The IMGT_HLA node points to a GFE as one of possibly many annotations.
 With this schema it is possible to analyze GFEs that do not have an IMGT_HLA referring to it.
 
-To see the how a GFE expands to its constituent components, this query `MATCH (n:GFE)-[:HAS_FEATURE]-(f:FEATURE)  where n.name ='HLA-A*01:03:01:01' RETURN f.term, f.rank
-order by f.term, f.rank` returns the corresponding features associated with the GFE referred to by the IMGT_HLA allele `HLA-A*01:03:01:01`.
+To see the how a GFE expands to its constituent components, this query 
+```MATCH (i:IMGT_HLA {name:'HLA-A*01:03:01:01'})-[]-(:GFE)-[]-(f:Feature) return f.term, f.rank order by f.term, f.rank``` 
+ returns the corresponding features associated with the GFE referred to by the IMGT_HLA allele `HLA-A*01:03:01:01`.
 
-![query result](https://github.com/nmdp-bioinformatics/GFE/blob/225e9c4be40f0bd3f16044502efa8a00841cb2c9/images/Neo4j%20Browser.png)
+![query result]()
 
 These features each have an accession number that is unique in the context of the (locus, term and rank) combination and is a **permanent reversible 1-to-1 mapping** between the sequence and the accession number in that context.
 
