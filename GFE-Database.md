@@ -65,7 +65,7 @@ To see the how a GFE expands to its constituent components, this query
 ```MATCH (i:IMGT_HLA {name:'HLA-A*01:03:01:01'})-[]-(:GFE)-[]-(f:Feature) return f.term, f.rank order by f.term, f.rank``` 
  returns the corresponding features associated with the GFE referred to by the IMGT_HLA allele `HLA-A*01:03:01:01`.
 
-![query result]()
+![query result](https://github.com/nmdp-bioinformatics/GFE/blob/67386c0c060a85a6d275bcaa036d9132cc61d671/images/0E9C47FE-AD95-4B23-8A7A-EC8DFF271127.jpeg)
 
 These features each have an accession number that is unique in the context of the (locus, term and rank) combination and is a **permanent reversible 1-to-1 mapping** between the sequence and the accession number in that context.
 
